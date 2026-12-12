@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>张庭宇 Zhang Tingyu — Marketing Editorial Portfolio 2026</title>
+<meta name="description" content="张庭宇的市场营销求职作品集 — 洞察驱动内容，内容驱动增长。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700;800;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* ==================== 视觉系统 ==================== */
+:root{
+  --paper:#F5F4F0;
+  --ink:#111111;
+  --klein:#0044FF;
+  --red:#FF3B30;
+  --grey:#E5E5E5;
+  --line:1px solid #111111;
+  --hair:1px solid rgba(17,17,17,.30);
+  --f-display:'Archivo Black','PingFang SC','Microsoft YaHei',sans-serif;
+  --f-sans:'Inter','PingFang SC','Microsoft YaHei','Hiragino Sans GB',sans-serif;
+  --f-mono:'Space Mono',ui-monospace,'SFMono-Regular',Consolas,monospace;
+  --pad:clamp(20px,4.5vw,72px);
+  --t-display:clamp(3.4rem,9vw,7.5rem);
+}
+*{margin:0;padding:0;box-sizing:border-box;border-radius:0!important;}
+html{scroll-behavior:smooth;}
+body{background:var(--paper);color:var(--ink);font-family:var(--f-sans);font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+::selection{background:var(--klein);color:#fff;}
+section{border-bottom:var(--line);position:relative;}
+a{color:inherit;text-decoration:none;}
+
+.eyebrow{font-family:var(--f-mono);font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;}
+.hl-r{color:var(--red);font-weight:900;}
+.hl-b{color:var(--klein);font-weight:900;}
+.mega{font-family:var(--f-display);font-weight:900;letter-spacing:-.035em;line-height:.85;}
+
+/* 区块头 */
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;border-bottom:var(--line);padding:18px var(--pad);flex-wrap:wrap;}
+.sec-head h2{font-family:var(--f-display);font-size:var(--t-display);font-weight:900;line-height:.85;letter-spacing:-.035em;}
+.sec-head .idx{font-family:var(--f-mono);font-size:12px;font-weight:700;color:var(--klein);letter-spacing:.08em;}
+
+/* 滚动淡入 */
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1);}
+.reveal.in{opacity:1;transform:none;}
+
+/* ==================== 媒体占位符 ==================== */
+.media-ph{
+  position:relative;
+  background:var(--grey);
+  border:1px dashed #111;
+  display:flex;align-items:center;justify-content:center;
+  text-align:center;
+  font-family:var(--f-mono);
+  font-size:clamp(11px,1.1vw,14px);
+  font-weight:700;
+  letter-spacing:.02em;
+  line-height:1.5;
+  padding:24px;
+  width:100%;
+  cursor:pointer;
+  transition:background .25s ease,color .25s ease;
+  color:var(--ink);
+  overflow:hidden;
+}
+.media-ph:hover{background:var(--klein);color:#fff;}
+.media-ph:hover .ph-badge{border-color:#fff;color:#fff;}
+.media-ph .ph-inner{max-width:90%;}
+.media-ph .ph-icon{display:block;font-size:1.6rem;margin-bottom:12px;opacity:.55;}
+.media-ph .ph-badge{position:absolute;top:12px;left:12px;font-size:9px;letter-spacing:.1em;border:1px solid #111;padding:4px 7px;}
+.media-ph .ph-plus{position:absolute;right:12px;bottom:10px;font-size:1.4rem;line-height:1;}
+.ar-45{aspect-ratio:4/5;}
+.ar-219{aspect-ratio:21/9;}
+.ar-916{aspect-ratio:9/16;}
+/* 已填真实素材的占位框：铺满、去虚线、取消 hover 变蓝 */
+.media-ph.has-media{padding:0;cursor:default;}
+.media-ph.has-media:hover{background:var(--grey);color:var(--ink);}
+.media-ph.has-media .fill-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}
+.ar-poster{aspect-ratio:2478/1455;}
+
+/* ==================== 模块 1 · HERO ==================== */
+.hero{min-height:100vh;display:grid;grid-template-rows:auto 1fr auto;}
+.hero-top{display:flex;justify-content:space-between;align-items:center;padding:16px var(--pad);border-bottom:var(--line);font-family:var(--f-mono);font-size:11px;font-weight:700;letter-spacing:.12em;}
+.hero-top .dot{display:inline-block;width:9px;height:9px;background:var(--klein);margin-right:8px;}
+.hero-main{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:clamp(24px,4.5vw,72px);padding:clamp(40px,8vh,112px) var(--pad);}
+.hero-id{display:flex;flex-direction:column;align-items:flex-start;}
+.hero-name{font-family:var(--f-display);font-size:clamp(2.5rem,5vw,4rem);font-weight:900;line-height:.95;letter-spacing:-.02em;}
+.hero-en{font-family:var(--f-mono);font-size:12px;font-weight:700;letter-spacing:.28em;margin-top:14px;text-transform:uppercase;color:#666;}
+.hero-identity{font-size:18px;font-weight:400;line-height:1.6;margin-top:32px;}
+.hero-identity .sep{color:var(--klein);padding:0 12px;font-weight:700;}
+.hero-contact{font-family:var(--f-mono);font-size:14px;margin-top:14px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;}
+.hero-contact a{border-bottom:1px solid #111;padding-bottom:2px;}
+.hero-contact a:hover{color:var(--klein);border-color:var(--klein);}
+.hero-contact .slash{color:#999;}
+.hero-xhs{font-family:var(--f-mono);font-size:14px;margin-top:12px;}
+.hero-xhs a{display:inline-flex;align-items:center;gap:8px;color:var(--ink);border-bottom:1px solid #111;padding-bottom:2px;transition:color .15s,border-color .15s;}
+.hero-xhs a:hover{color:var(--klein);border-color:var(--klein);}
+.hero-xhs .xhs-mark{display:inline-block;width:16px;height:16px;background:var(--klein);color:#fff;font-family:var(--f-mono);font-size:10px;font-weight:700;line-height:16px;text-align:center;}
+/* HERO 人像视觉列 */
+.hero-visual{display:flex;align-items:flex-end;gap:clamp(12px,1.4vw,18px);border-left:var(--hair);padding-left:clamp(16px,1.8vw,28px);}
+.hero-role{writing-mode:vertical-rl;transform:rotate(180deg);font-family:var(--f-display);font-weight:900;font-size:clamp(.95rem,1.15vw,1.15rem);line-height:1;letter-spacing:.18em;color:var(--ink);white-space:nowrap;padding-bottom:8px;}
+.hero-stage{position:relative;flex:0 0 auto;}
+.hero-plate{position:relative;height:clamp(300px,50vh,470px);width:auto;aspect-ratio:4/5;background:var(--klein);border:var(--line);overflow:hidden;}
+.hero-plate>img{position:absolute;left:50%;bottom:0;height:97%;width:auto;transform:translateX(-50%);display:block;}
+.hero-plate .plate-tag{position:absolute;left:10px;top:10px;font-family:var(--f-mono);font-size:9px;font-weight:700;letter-spacing:.12em;color:#fff;border:1px solid rgba(255,255,255,.85);padding:4px 6px;}
+.hero-chip{position:absolute;right:-8%;top:-8%;width:clamp(76px,34%,146px);aspect-ratio:1;background:var(--paper);border:var(--line);padding:6px;box-shadow:0 14px 34px rgba(17,17,17,.18);}
+.hero-chip img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block;}
+
+.marquee{height:clamp(48px,5.5vw,66px);background:var(--klein);color:#fff;border-top:var(--line);overflow:hidden;display:flex;align-items:center;}
+.marquee-track{display:flex;flex-shrink:0;white-space:nowrap;animation:marquee 30s linear infinite;width:max-content;}
+.marquee-track .seg{flex-shrink:0;display:flex;align-items:center;}
+.marquee-track span{font-family:var(--f-mono);font-weight:700;font-size:clamp(13px,1.5vw,18px);letter-spacing:.04em;padding:0 1.3rem;}
+.marquee-track b{padding:0 .25rem;}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ==================== 模块 2 · EDUCATION ==================== */
+.edu-grid{display:grid;grid-template-columns:1.15fr .85fr;}
+.edu-col{padding:var(--pad);display:flex;flex-direction:column;}
+.edu-left{border-right:var(--line);}
+.edu-head{border-bottom:var(--line);padding-bottom:20px;margin-bottom:26px;}
+.edu-head .yr{font-family:var(--f-mono);font-size:11px;font-weight:700;color:var(--klein);letter-spacing:.06em;}
+.edu-head h3{font-family:var(--f-display);font-size:clamp(1.8rem,4vw,3rem);font-weight:900;line-height:1;letter-spacing:-.02em;margin:10px 0 0;}
+.edu-head h3 small{display:block;font-family:var(--f-mono);font-size:12px;font-weight:700;color:#666;letter-spacing:.04em;margin-top:8px;}
+.edu-gpa{font-family:var(--f-display);font-size:clamp(2.4rem,5vw,3.6rem);font-weight:900;color:var(--red);letter-spacing:-.03em;line-height:1;margin-top:14px;}
+.edu-gpa small{font-family:var(--f-mono);font-size:12px;color:var(--ink);font-weight:700;}
+
+/* 课程组：本专业 vs 跨界，用等宽小标签 + 克莱因蓝细线区分 */
+.edu-group{margin-bottom:26px;}
+.edu-tag{font-family:var(--f-mono);font-size:10px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:#777;display:flex;align-items:center;gap:10px;margin-bottom:14px;line-height:1;}
+.edu-tag::before{content:"";flex:0 0 18px;height:2px;background:#bbb;}
+.edu-group.cross{border-left:2px solid var(--klein);padding-left:16px;}
+.edu-group.cross .edu-tag{color:var(--klein);}
+.edu-group.cross .edu-tag::before{background:var(--klein);}
+.edu-list{display:flex;flex-wrap:wrap;gap:8px 20px;}
+.edu-list span{font-size:14px;font-weight:600;line-height:1.4;position:relative;padding-left:14px;}
+.edu-list span::before{content:"";position:absolute;left:0;top:.62em;width:5px;height:5px;background:#111;}
+.edu-group.cross .edu-list span::before{background:var(--klein);}
+
+.edu-honors{border-top:var(--line);padding-top:20px;}
+.edu-honors .edu-tag{color:var(--ink);}
+.edu-honors .edu-tag::before{background:var(--ink);}
+.edu-honor{display:flex;flex-wrap:wrap;gap:8px;}
+.edu-honor span{border:var(--line);padding:8px 12px;font-weight:700;font-size:12px;}
+
+.edu-core .item{padding:12px 0;border-bottom:1px dashed #ccc;}
+.edu-core .item:first-child{padding-top:0;}
+.edu-core .item:last-child{border-bottom:none;}
+.edu-core .en{font-family:var(--f-mono);font-weight:700;color:var(--klein);font-size:13px;display:block;line-height:1.4;}
+.edu-core .cn{font-size:13px;color:#555;display:block;margin-top:5px;}
+.edu-note{margin-top:auto;border-top:var(--line);padding-top:20px;font-family:var(--f-mono);font-size:12px;line-height:1.9;color:#555;}
+.edu-note b{color:var(--ink);}
+
+/* ==================== 模块 3 · EXPERIENCE ==================== */
+/* STAR 通用行 */
+.star-row{display:grid;grid-template-columns:26px 1fr;gap:12px;padding:11px 0;border-bottom:var(--hair);align-items:start;}
+.star-row:last-child{border-bottom:none;}
+.star-row .k{font-family:var(--f-display);color:var(--klein);font-size:1.35rem;line-height:1;}
+.star-row .t b{font-family:var(--f-mono);font-size:10px;letter-spacing:.1em;color:#777;display:block;margin-bottom:4px;}
+.star-row .t p{font-size:14px;line-height:1.65;font-weight:500;}
+
+.exp-head{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:baseline;border-top:var(--line);padding:16px var(--pad);}
+.exp-head .num{font-family:var(--f-display);font-size:2.6rem;color:var(--klein);font-weight:900;line-height:.8;}
+.exp-head .co{font-family:var(--f-display);font-size:clamp(1.6rem,3.2vw,2.8rem);font-weight:900;letter-spacing:-.02em;line-height:1;}
+.exp-head .co span{display:block;font-family:var(--f-mono);font-size:11px;font-weight:700;color:#666;letter-spacing:.05em;margin-top:6px;}
+
+/* 01 宝洁：四栏展览式画廊（核心区块） */
+.exp-gallery{border-bottom:var(--line);}
+.gal-head{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:end;padding:18px var(--pad);border-bottom:var(--line);}
+.gal-num{font-family:var(--f-display);font-size:2.6rem;color:var(--klein);font-weight:900;line-height:.8;}
+.gal-head h3{font-family:var(--f-display);font-size:clamp(1.8rem,3.6vw,3rem);font-weight:900;letter-spacing:-.02em;line-height:1;}
+.gal-head h3 em{font-style:normal;color:#999;}
+.gal-sub{font-family:var(--f-mono);font-size:11px;font-weight:700;color:#666;letter-spacing:.05em;margin-top:8px;}
+.gal-grid{display:grid;grid-template-columns:repeat(4,1fr);}
+.gal-col{border-right:var(--line);display:flex;flex-direction:column;}
+.gal-col:last-child{border-right:none;}
+.gal-media{aspect-ratio:3/4;overflow:hidden;}
+.gal-media .ph-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+.gal-media .ph-img[src=""]{opacity:0;}
+.gal-media video.ph-img{object-fit:cover;background:#111;}
+.gal-media-duo{display:grid;grid-template-rows:1fr 1fr;gap:0;padding:0;background:var(--grey);}
+.gal-media-duo .duo{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;}
+.gal-media-duo .duo img{width:100%;height:100%;object-fit:contain;display:block;}
+.gal-media-duo .duo + .duo{border-top:1px solid var(--ink);}
+.gal-media.has-media:hover{background:var(--grey);}
+.gal-media .ph-inner{font-size:12px;}
+.gal-text{padding:20px;border-top:var(--line);flex:1;}
+.gal-star{font-family:var(--f-display);color:var(--klein);font-size:1.5rem;font-weight:900;line-height:1;margin-bottom:12px;letter-spacing:-.02em;}
+.gal-label{font-family:var(--f-mono);font-size:10px;letter-spacing:.1em;color:#777;display:block;margin-bottom:8px;}
+.gal-text p{font-size:14px;line-height:1.65;font-weight:500;}
+.gal-metric{padding:7px 0;border-bottom:var(--hair);}
+.gal-metric .lab{font-family:var(--f-mono);font-size:11px;font-weight:700;color:#666;letter-spacing:.06em;}
+.gal-metric .val{font-family:var(--f-display);font-size:clamp(24px,2.4vw,34px);font-weight:900;color:var(--red);line-height:1;letter-spacing:-.02em;margin-left:8px;}
+.gal-metric .sub{display:block;font-family:var(--f-mono);font-size:10px;color:#777;margin-top:3px;}
+.gal-best{margin-top:12px;font-weight:700;font-size:13px;}
+
+/* 02 讯飞：上通栏宽图 / 下左右 */
+.exp-ifly{border-bottom:var(--line);}
+.exp-ifly .wide{padding:var(--pad);border-bottom:var(--line);}
+.exp-ifly .body{display:grid;grid-template-columns:38% 62%;}
+.exp-ifly .name{padding:var(--pad);border-right:var(--line);display:flex;flex-direction:column;justify-content:space-between;}
+.exp-ifly .name h3{font-family:var(--f-display);font-size:clamp(2.2rem,5vw,4rem);font-weight:900;line-height:.9;letter-spacing:-.03em;}
+.exp-ifly .convert{font-family:var(--f-display);font-size:clamp(3rem,7vw,6rem);color:var(--red);font-weight:900;letter-spacing:-.04em;line-height:.85;}
+.exp-ifly .convert small{display:block;font-family:var(--f-mono);font-size:12px;color:var(--ink);font-weight:700;margin-top:8px;}
+.exp-ifly .stars{padding:var(--pad);}
+
+/* 03 个人创作：错落双瀑布流 */
+.exp-creator{border-bottom:var(--line);}
+.exp-creator .body{display:grid;grid-template-columns:50% 50%;}
+.exp-creator .col-media{padding:var(--pad);border-right:var(--line);display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start;}
+.exp-creator .col-media .shift{margin-top:64px;}
+.exp-creator .col-txt{padding:var(--pad);display:flex;flex-direction:column;justify-content:center;position:relative;}
+/* 02 ID 署名：粉丝数据上方留白区 */
+.exp-creator .creator-id{display:flex;flex-direction:column;align-items:flex-start;margin-bottom:clamp(18px,2.6vw,30px);color:var(--ink);}
+.exp-creator .creator-id .id-label{font-family:var(--f-mono);font-size:10px;font-weight:700;letter-spacing:.22em;color:#8a8a8a;}
+.exp-creator .creator-id .id-name{display:flex;align-items:center;gap:9px;font-family:var(--f-display);font-weight:900;font-size:clamp(1.45rem,2.9vw,2.25rem);line-height:1.1;letter-spacing:-.01em;margin-top:9px;transition:color .18s;}
+.exp-creator .creator-id .id-name .xhs-mark{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;width:1.55em;height:1.55em;background:var(--klein);color:#fff;font-family:var(--f-mono);font-size:.46em;font-weight:700;line-height:1;transition:background .18s;}
+.exp-creator .creator-id .id-arrow{font-family:var(--f-mono);font-size:11px;font-weight:700;letter-spacing:.06em;color:#666;margin-top:11px;padding-bottom:2px;border-bottom:1px solid #c9c9c9;transition:color .18s,border-color .18s;}
+.exp-creator .creator-id:hover .id-name,.exp-creator .creator-id:focus-visible .id-name{color:var(--klein);}
+.exp-creator .creator-id:hover .id-name .xhs-mark,.exp-creator .creator-id:focus-visible .id-name .xhs-mark{background:var(--red);}
+.exp-creator .creator-id:hover .id-arrow,.exp-creator .creator-id:focus-visible .id-arrow{color:var(--klein);border-color:var(--klein);}
+.exp-creator .floating{text-align:center;border-top:var(--line);border-bottom:var(--line);padding:24px 0;margin-bottom:24px;}
+.exp-creator .floating .n1{font-family:var(--f-display);font-size:clamp(3.2rem,7vw,6rem);color:var(--red);font-weight:900;line-height:.85;letter-spacing:-.04em;}
+.exp-creator .floating .n2{font-family:var(--f-display);font-size:clamp(2.4rem,5vw,4.4rem);color:var(--klein);font-weight:900;line-height:.9;letter-spacing:-.04em;}
+.exp-creator .floating small{display:block;font-family:var(--f-mono);font-size:11px;font-weight:700;letter-spacing:.06em;margin-top:6px;color:#666;}
+
+/* 04 影石：左图右文 */
+.exp-insta{display:grid;grid-template-columns:52% 48%;border-bottom:var(--line);}
+.exp-insta .media{padding:var(--pad);border-right:var(--line);display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start;}
+.exp-insta .media .shift{margin-top:64px;}
+.exp-insta .txt{padding:var(--pad);display:flex;flex-direction:column;justify-content:center;}
+.exp-insta .big{font-family:var(--f-display);font-size:clamp(2.6rem,6vw,5rem);color:var(--red);font-weight:900;line-height:.85;letter-spacing:-.04em;text-align:right;margin-bottom:20px;}
+.exp-insta .big small{display:block;font-family:var(--f-mono);font-size:11px;color:var(--ink);font-weight:700;margin-top:8px;}
+
+/* 05 江苏广电：左右各 50% */
+.exp-jsbc{display:grid;grid-template-columns:50% 50%;}
+.exp-jsbc .media{padding:var(--pad);border-right:var(--line);display:flex;align-items:center;}
+.exp-jsbc .txt{padding:var(--pad);display:flex;flex-direction:column;justify-content:space-between;}
+.exp-jsbc .expo{font-family:var(--f-display);font-size:clamp(3.4rem,9vw,8rem);color:var(--red);font-weight:900;line-height:.8;letter-spacing:-.05em;}
+.exp-jsbc .expo small{display:block;font-family:var(--f-mono);font-size:13px;color:var(--ink);font-weight:700;margin-top:12px;letter-spacing:.02em;}
+
+/* ==================== 模块 4 · AI PROJECTS · BENTO ==================== */
+.bento{display:grid;grid-template-columns:repeat(12,1fr);}
+.bento-box{padding:var(--pad);display:flex;flex-direction:column;gap:16px;min-height:260px;}
+.bento-tag{font-family:var(--f-mono);font-size:11px;font-weight:700;color:var(--klein);letter-spacing:.08em;}
+.bento-box h3{font-family:var(--f-display);font-size:clamp(1.5rem,3vw,2.6rem);font-weight:900;line-height:1;letter-spacing:-.02em;}
+.bento-tools{display:flex;flex-wrap:wrap;gap:6px;}
+.bento-tools span{font-family:var(--f-mono);font-size:10px;font-weight:700;background:var(--ink);color:var(--paper);padding:5px 8px;}
+.bento-box p{font-size:13.5px;line-height:1.6;font-weight:500;}
+.bento-box .media-ph{margin-top:auto;font-size:11px;}
+
+.b-a{grid-column:span 7;border-right:var(--line);border-bottom:var(--line);}
+.b-a h3{font-size:clamp(2rem,4.5vw,3.6rem);}
+.b-a .media-ph{margin-top:auto;margin-bottom:auto;}
+.b-side{grid-column:span 5;display:grid;grid-template-rows:1fr 1fr;border-bottom:var(--line);}
+.b-side .bento-box:first-child{border-bottom:var(--line);}
+.b-b,.b-c{min-height:0;}
+.b-d{grid-column:span 12;}
+.b-d .inner{display:grid;grid-template-columns:1fr 336px 1fr;gap:var(--pad);align-items:center;}
+.b-d h3{font-size:clamp(1.7rem,3.2vw,2.7rem);}
+.b-d .media-ph{aspect-ratio:9/16;margin-top:0;background:#111;box-shadow:0 18px 44px rgba(0,0,0,.18);}
+.b-d .media-ph.has-media:hover{background:#111;}
+.b-spec{font-family:var(--f-mono);font-size:10px;font-weight:700;letter-spacing:.1em;color:#888;border-top:var(--hair);padding-top:12px;margin-top:16px;line-height:1.7;max-width:30em;}
+.b-d .inner>div:first-child p{max-width:30em;}
+.b-flow{border-left:var(--hair);padding-left:var(--pad);max-width:24em;}
+.b-flow-t{font-family:var(--f-mono);font-size:10px;font-weight:700;letter-spacing:.14em;color:var(--klein);border-bottom:var(--hair);padding-bottom:10px;margin-bottom:16px;}
+.b-flow ol{list-style:none;display:grid;gap:14px;}
+.b-flow li{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:baseline;font-family:var(--f-mono);font-size:12px;font-weight:700;line-height:1.5;}
+.b-flow li span{color:var(--red);font-size:10px;letter-spacing:.06em;}
+.b-flow li em{font-style:normal;color:#666;font-weight:500;display:block;font-size:11px;line-height:1.45;margin-top:3px;}
+
+/* ==================== 模块 5 · SKILLS + FOOTER ==================== */
+.skill-grid{display:grid;grid-template-columns:1fr 1fr;}
+.skill-grid .col{padding:var(--pad);}
+.skill-grid .col:first-child{border-right:var(--line);}
+.skill-grid h3{font-family:var(--f-mono);font-size:12px;font-weight:700;letter-spacing:.14em;border-bottom:var(--line);padding-bottom:12px;margin-bottom:20px;text-transform:uppercase;}
+.tag-cloud{display:flex;flex-wrap:wrap;gap:8px;}
+.tag-cloud span{font-family:var(--f-mono);font-size:13px;font-weight:700;border:var(--line);padding:8px 12px;}
+.lang-line{display:flex;justify-content:space-between;gap:14px;border-bottom:var(--hair);padding:12px 0;font-family:var(--f-mono);font-size:13px;font-weight:700;}
+.lang-line:last-child{border-bottom:none;}
+.lang-line .v{color:var(--klein);}
+.interest-txt{font-family:var(--f-mono);font-size:13px;line-height:1.9;font-weight:700;}
+.interest-txt .id{color:var(--red);}
+
+.footer{background:var(--ink);color:var(--paper);padding:var(--pad);border-bottom:none;}
+.footer-label{font-family:var(--f-mono);font-size:11px;font-weight:700;letter-spacing:.16em;color:#888;margin-bottom:22px;}
+.footer-mail{font-family:var(--f-display);font-size:clamp(1.5rem,5vw,4.2rem);font-weight:900;letter-spacing:-.03em;line-height:1;word-break:break-all;border-bottom:5px solid var(--klein);padding-bottom:8px;display:inline-block;}
+.footer-mail:hover{color:var(--klein);}
+.footer-row{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-top:34px;}
+.avail{background:var(--red);color:#fff;font-family:var(--f-mono);font-size:clamp(14px,1.6vw,18px);font-weight:700;padding:18px 22px;}
+.footer-bottom{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid #333;margin-top:44px;padding-top:18px;font-family:var(--f-mono);font-size:11px;color:#777;letter-spacing:.05em;}
+
+/* ==================== MODAL ==================== */
+.modal{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:20px;}
+.modal.open{display:flex;}
+.modal-backdrop{position:absolute;inset:0;background:rgba(17,17,17,.86);}
+.modal-box{position:relative;background:var(--paper);border:var(--line);width:min(760px,100%);max-height:90vh;overflow:auto;padding:clamp(22px,4vw,44px);}
+.modal-x{position:absolute;top:14px;right:18px;background:none;border:none;font-family:var(--f-mono);font-size:28px;cursor:pointer;line-height:1;}
+.modal-x:hover{color:var(--klein);}
+.modal-x:focus{outline:none;}
+.modal-x:focus-visible{outline:2px solid var(--klein);outline-offset:4px;}
+.modal-box:focus{outline:none;}
+.modal-kicker{font-family:var(--f-mono);font-size:11px;font-weight:700;color:var(--klein);letter-spacing:.1em;}
+.modal-box h3{font-family:var(--f-display);font-size:clamp(1.6rem,4vw,2.8rem);font-weight:900;line-height:1;margin:12px 0 20px;letter-spacing:-.02em;}
+.modal-meta{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:var(--line);margin-bottom:22px;}
+.modal-meta div{background:var(--paper);padding:14px;}
+.modal-meta .lbl{font-family:var(--f-mono);font-size:10px;font-weight:700;color:#777;letter-spacing:.08em;display:block;margin-bottom:6px;}
+.modal-meta .val{font-family:var(--f-mono);font-size:13px;font-weight:700;}
+.modal-lead{font-size:15px;line-height:1.8;font-weight:600;margin:0 0 22px;color:#1a1a1a;}
+.modal-block{border-top:var(--hair);padding-top:15px;margin-bottom:15px;}
+.modal-block b{font-family:var(--f-mono);font-size:10px;font-weight:700;letter-spacing:.1em;color:var(--klein);display:block;margin-bottom:7px;}
+.modal-block p{font-size:14px;line-height:1.8;font-weight:500;margin:0;}
+.modal-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:20px;}
+.modal-tags span{font-family:var(--f-mono);font-size:10px;font-weight:700;background:var(--ink);color:var(--paper);padding:5px 8px;}
+.modal-link{display:inline-block;font-family:var(--f-mono);font-size:11px;font-weight:700;border:1px solid var(--klein);color:var(--klein);padding:9px 14px;margin-top:10px;text-decoration:none;}
+.modal-link:hover{background:var(--klein);color:#fff;}
+body.modal-lock{overflow:hidden;}
+
+/* ==================== 响应式 ==================== */
+@media(max-width:768px){
+  .hero-main{grid-template-columns:1fr;gap:22px;}
+  .hero-visual{flex-direction:column;align-items:flex-start;gap:10px;border-left:none;padding-left:0;}
+  .hero-role{writing-mode:horizontal-tb;transform:none;padding-bottom:0;}
+  .hero-plate{width:min(250px,64vw);height:auto;}
+  .hero-chip{width:76px;right:-14px;top:-14px;}
+  .hero-identity{font-size:16px;}
+  .hero-contact{font-size:13px;}
+  .hero-xhs{font-size:13px;}
+  .edu-grid{grid-template-columns:1fr;}
+  .edu-left{border-right:none;}
+  .gal-grid{grid-template-columns:1fr;}
+  .gal-col{border-right:none;border-bottom:var(--line);}
+  .gal-col:last-child{border-bottom:none;}
+  .gal-head{grid-template-columns:1fr;gap:8px;}
+  .gal-num{line-height:1;}
+  .exp-ifly .body,.exp-creator .body,.exp-insta,.exp-jsbc,.b-d .inner,.skill-grid{grid-template-columns:1fr;}
+  .exp-ifly .name,.exp-creator .col-media,.exp-insta .media,.exp-jsbc .media,.skill-grid .col:first-child{border-right:none;border-bottom:var(--line);}
+  .exp-creator .col-media{grid-template-columns:1fr 1fr;}
+  .exp-creator .col-media .shift{margin-top:0;}
+  .exp-insta .media .shift{margin-top:0;}
+  .b-a,.b-side{grid-column:span 12;}
+  .b-side{grid-template-rows:auto auto;}
+  .b-a{border-right:none;}
+  .b-d .inner{gap:22px;}
+  .b-d .media-ph{max-width:290px;width:100%;margin-left:auto;margin-right:auto;}
+  .b-flow{border-left:none;padding-left:0;border-top:var(--hair);padding-top:18px;}
+  .modal-meta{grid-template-columns:1fr;}
+}
+@media(max-width:480px){
+  .exp-creator .col-media{grid-template-columns:1fr;gap:14px;}
+}
+@media(prefers-reduced-motion:reduce){
+  .marquee-track{animation:none;}
+  .reveal{transition:none;opacity:1;transform:none;}
+}
+</style>
+</head>
+<body>
+
+<!-- ============ 模块 1 · HERO ============ -->
+<section class="hero" id="top">
+  <div class="hero-top">
+    <span><span class="dot"></span>EDITORIAL PORTFOLIO / 2026</span>
+    <span>MARKETING INTERN — ZHANG TINGYU</span>
+  </div>
+  <div class="hero-main">
+    <div class="hero-id">
+      <h1 class="hero-name">张庭宇</h1>
+      <div class="hero-en">Zhang Tingyu</div>
+      <p class="hero-identity">南京大学<span class="sep">|</span>28届本科毕业生<span class="sep">|</span>俄语语言文学专业</p>
+      <div class="hero-contact">
+        <a href="mailto:mileszhang2005@163.com">mileszhang2005@163.com</a>
+        <span class="slash">/</span>
+        <a href="tel:+8617859625685">(+86)17859625685</a>
+      </div>
+      <div class="hero-xhs">
+        <a href="https://www.xiaohongshu.com/user/profile/5e9f7ef4000000000100116d?xsec_token=ABHiPtLygqAznj0VrWhIxRbnVW0iDmOOxk1PXbsnLYAb4%3D&xsec_source=pc_search" target="_blank" rel="noopener noreferrer"><span class="xhs-mark">红</span>小红书 @张小庭不停 ↗</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-role">Marketing</div>
+      <div class="hero-stage">
+        <div class="hero-plate">
+          <img src="assets/portrait-main.webp" alt="张庭宇 — 内容创作者形象照" width="760" height="1028" decoding="async">
+          <span class="plate-tag">FIG. 01 / CREATOR</span>
+        </div>
+        <div class="hero-chip">
+          <img src="assets/portrait-detail.webp" alt="张庭宇 — 影翎 A1 航拍视角" width="520" height="520" decoding="async">
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="marquee">
+    <div class="marquee-track">
+      <div class="seg"><span>Consumer Insight <b>✦</b></span><span>Brand Campaign Strategy <b>✦</b></span><span>Data-Driven Content <b>✦</b></span><span>AI Workflow <b>✦</b></span><span>ROI Optimization <b>✦</b></span></div>
+      <div class="seg"><span>Consumer Insight <b>✦</b></span><span>Brand Campaign Strategy <b>✦</b></span><span>Data-Driven Content <b>✦</b></span><span>AI Workflow <b>✦</b></span><span>ROI Optimization <b>✦</b></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 模块 2 · EDUCATION ============ -->
+<section id="education">
+  <div class="sec-head reveal"><h2>Education</h2><span class="idx">02 / 05 — 教育经历</span></div>
+  <div class="edu-grid">
+    <!-- 左：南京大学 -->
+    <div class="edu-col edu-left reveal">
+      <div class="edu-head">
+        <div class="yr">2024.09 — 2028.06</div>
+        <h3>南京大学<small>NANJING UNIVERSITY · 俄语语言文学</small></h3>
+        <div class="edu-gpa">4.53 <small>/ 5.0 GPA</small></div>
+      </div>
+      <div class="edu-group">
+        <div class="edu-tag">CORE · 语言本专业</div>
+        <div class="edu-list"><span>综合俄语基础</span><span>俄语语音与会话</span><span>俄罗斯概况</span></div>
+      </div>
+      <div class="edu-group cross">
+        <div class="edu-tag">CROSS-DISCIPLINARY · 营销与传播跨界课程</div>
+        <div class="edu-list"><span>市场营销</span><span>数字营销传播</span><span>媒介案例分析</span><span>新媒体技术应用</span></div>
+      </div>
+      <div class="edu-honors">
+        <div class="edu-tag">HONORS · 核心荣誉</div>
+        <div class="edu-honor"><span>南京大学人民奖学金</span><span>校级社会实践十佳个人</span><span>优秀学生干部</span></div>
+      </div>
+    </div>
+    <!-- 右：HSE 交换 -->
+    <div class="edu-col edu-right reveal">
+      <div class="edu-head">
+        <div class="yr">2026.09 — 2026.12 · EXCHANGE</div>
+        <h3>俄罗斯高等经济大学<small>HSE UNIVERSITY · 交换生</small></h3>
+        <div class="edu-gpa">5.0 <small>/ 5.0 GPA</small></div>
+      </div>
+      <div class="edu-group cross">
+        <div class="edu-tag">CORE COURSES · 核心课程</div>
+        <div class="edu-core">
+          <div class="item"><span class="en">AI and Business Analytics Technologies</span><span class="cn">人工智能与商业分析技术</span></div>
+          <div class="item"><span class="en">Doing Business in Asia</span><span class="cn">亚洲商业环境与实务</span></div>
+        </div>
+      </div>
+      <div class="edu-note"><b>语言 × 商科 × AI</b> 的跨界复合背景<br>以全球化视野驱动市场营销决策。</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 模块 3 · EXPERIENCE ============ -->
+<section id="experience">
+  <div class="sec-head reveal"><h2>Experience</h2><span class="idx">03 / 05 — 实习与实践 · STAR</span></div>
+
+  <!-- 01 宝洁：四栏展览式画廊（核心区块） -->
+  <article class="exp-gallery reveal">
+    <div class="gal-head">
+      <span class="gal-num">01</span>
+      <div>
+        <h3>P&amp;G 宝洁 <em>/ 品牌营销项目实习</em></h3>
+        <div class="gal-sub">BRAND MARKETING INTERN · 吉列 × F1 AUDI</div>
+      </div>
+    </div>
+    <div class="gal-grid">
+      <div class="gal-col">
+        <div class="gal-media media-ph has-media" data-title="联名主视觉海报" data-project="pg" data-ratio="3:4 · 竖屏" data-note="吉列 × F1 Audi 联名主视觉海报。" data-code="&lt;img src='assets/S.jpg' alt='联名海报' style='width:100%;aspect-ratio:3/4;object-fit:cover'&gt;"><img src="assets/S.jpg" alt="联名海报" class="ph-img"></div>
+        <div class="gal-text">
+          <div class="gal-star">[ S ]</div>
+          <b class="gal-label">SITUATION · 商业情境</b>
+          <p>吉列与 F1 Audi 开展联名营销，需将品牌主张转化为精准触达核心受众的营销内容。</p>
+        </div>
+      </div>
+      <div class="gal-col">
+        <div class="gal-media media-ph has-media gal-media-duo" data-title="用户洞察" data-project="pg" data-ratio="16:9 · 双图" data-note="剃须人群用户深访与社媒 UGC 洞察：爱用 / 不用的真实原因。" data-code="&lt;img src='assets/T1.png' alt='用户洞察1' style='width:100%'&gt;&lt;img src='assets/T2.png' alt='用户洞察2' style='width:100%'&gt;">
+          <div class="duo"><img src="assets/T1.png" alt="用户洞察 · 不用手动剃须刀的原因"></div>
+          <div class="duo"><img src="assets/T2.png" alt="用户洞察 · 爱用手动剃须刀的原因"></div>
+        </div>
+        <div class="gal-text">
+          <div class="gal-star">[ T ]</div>
+          <b class="gal-label">TASK · 核心任务</b>
+          <p>深挖消费者需求，将洞察转化为具体的传播方案与短视频创意。</p>
+        </div>
+      </div>
+      <div class="gal-col">
+        <div class="gal-media media-ph has-media" data-title="直播间方案" data-project="pg" data-ratio="9:19 · 竖屏" data-note="吉列剃须刀抖音直播间画面，限时机型合成投放素材。" data-code="&lt;img src='assets/A.png' alt='直播间方案' style='width:100%;object-fit:cover'&gt;"><img src="assets/A.png" alt="直播间方案" class="ph-img"></div>
+        <div class="gal-text">
+          <div class="gal-star">[ A ]</div>
+          <b class="gal-label">ACTION · 操盘动作</b>
+          <p>提炼“吉列助力你的高光时刻”主张；设计 <span class="hl-b">3 个</span>系列脚本，协同产出直播间方案、AI 效果广告创意及 <span class="hl-b">10 条</span>投放素材。</p>
+        </div>
+      </div>
+      <div class="gal-col">
+        <div class="gal-media media-ph has-media" data-title="数据看板" data-project="pg" data-ratio="视频 · 竖屏" data-note="吉列项目投放 / 效果广告复盘视频。" data-code="&lt;video src='assets/R.mp4' controls style='width:100%;object-fit:cover'&gt;&lt;/video&gt;"><video src="assets/R.mp4" class="ph-img" autoplay muted loop playsinline></video></div>
+        <div class="gal-text">
+          <div class="gal-star">[ R ]</div>
+          <b class="gal-label">RESULT · 数据结果</b>
+          <div class="gal-metric"><span class="lab">ROI</span><span class="val">3.87</span></div>
+          <div class="gal-metric"><span class="lab">CTR</span><span class="val">4.96%</span><span class="sub">跑赢同期大盘 1.28%</span></div>
+          <p class="gal-best">终审获评 <span class="hl-b">Best Case</span></p>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- 02 个人创作：错落双瀑布流 -->
+  <article class="exp-creator reveal">
+    <div class="exp-head"><span class="num">02</span><span class="co">全平台内容创作<span>CREATOR · 内容—种草—变现链路</span></span></div>
+    <div class="body">
+      <div class="col-media">
+        <div class="media-ph ar-916 has-media" data-title="灵光 App 合作视频" data-project="creator" data-ratio="9:16 · 竖屏" data-note="灵光 App 品牌合作 / 产品演示竖屏视频。" data-code="&lt;video src='assets/lingguang-app.mp4' controls style='width:100%;aspect-ratio:9/16;object-fit:cover'&gt;&lt;/video&gt;"><video src="assets/lingguang-app.mp4" class="fill-img" autoplay muted loop playsinline></video></div>
+        <div class="shift"><div class="media-ph ar-916 has-media" data-title="F1 多语种志愿者视频" data-project="creator" data-ratio="9:16 · 竖屏" data-note="F1 上海站多语种志愿者视角视频，突出跨文化现场洞察。" data-code="&lt;video src='assets/F1.mp4' controls style='width:100%;aspect-ratio:9/16;object-fit:cover'&gt;&lt;/video&gt;"><video src="assets/F1.mp4" class="fill-img" autoplay muted loop playsinline></video></div></div>
+      </div>
+      <div class="col-txt">
+        <a class="creator-id" href="https://www.xiaohongshu.com/user/profile/5e9f7ef4000000000100116d?xsec_token=ABHiPtLygqAznj0VrWhIxRbnVW0iDmOOxk1PXbsnLYAb4%3D&xsec_source=pc_search" target="_blank" rel="noopener noreferrer">
+          <span class="id-label">ACCOUNT ID / 账号</span>
+          <span class="id-name"><span class="xhs-mark">红</span>@张小庭不停</span>
+          <span class="id-arrow">小红书主页 ↗</span>
+        </a>
+        <div class="floating"><div class="n1">10w+ 粉丝</div><small>FULL-NETWORK FOLLOWERS</small><div class="n2">1460w 播放</div><small>SINGLE VIDEO VIEWS</small></div>
+        <div class="star-row"><span class="k">S</span><div class="t"><b>SITUATION · 商业情境</b><p>从 0 到 1 探索多平台生态，建立具备高度粘性的个人 IP。</p></div></div>
+        <div class="star-row"><span class="k">T</span><div class="t"><b>TASK · 核心任务</b><p>在保持原生内容质感的前提下，跑通“内容创作—品牌种草—商业变现”链路。</p></div></div>
+        <div class="star-row"><span class="k">A</span><div class="t"><b>ACTION · 操盘动作</b><p>洞察粉丝画像与数据漏斗；将品牌 Brief 转化为符合平台语境的爆款内容；独立完成商务谈判、脚本创意与效果复盘。</p></div></div>
+        <div class="star-row"><span class="k">R</span><div class="t"><b>RESULT · 数据结果</b><p>全网沉淀 <span class="hl-r">10w+ 粉丝</span>，单条播放 <span class="hl-r">1460w</span>；拓展并合作 <span class="hl-b">28+ 品牌</span>。</p></div></div>
+      </div>
+    </div>
+  </article>
+
+  <!-- 03 影石：左图右文 -->
+  <article class="exp-insta reveal">
+    <div class="media">
+      <div class="media-ph ar-45 has-media" data-title="影石 Mic Pro 合作视频" data-project="insta" data-ratio="4:5 · 竖屏" data-note="影石 Insta360 Mic Pro 品牌合作 / 产品演示竖屏视频。" data-code="&lt;video src='assets/insta360-mic-pro.mp4' controls style='width:100%;aspect-ratio:4/5;object-fit:cover'&gt;&lt;/video&gt;"><video src="assets/insta360-mic-pro.mp4" class="fill-img" autoplay muted loop playsinline></video></div>
+      <div class="shift"><div class="media-ph ar-45 has-media" data-title="影翎 A1 合作视频" data-project="insta" data-ratio="4:5 · 竖屏" data-note="影翎 A1 品牌合作 / 产品演示竖屏视频。" data-code="&lt;video src='assets/yingling-a1.mp4' controls style='width:100%;aspect-ratio:4/5;object-fit:cover'&gt;&lt;/video&gt;"><video src="assets/yingling-a1.mp4" class="fill-img" autoplay muted loop playsinline></video></div></div>
+    </div>
+    <div class="txt">
+      <div class="head-inline"><div class="exp-head" style="padding-left:0;padding-right:0;border-top:none;"><span class="num">03</span><span class="co">影石 Insta360<span>CAMPUS CREATOR AMBASSADOR</span></span></div></div>
+      <div class="big">1000w+<small>单条播放 · 100w+ 点赞</small></div>
+      <div class="star-row"><span class="k">S</span><div class="t"><b>SITUATION · 商业情境</b><p>作为大使，需高频产出高质量短视频，实现影石产品在校园场景的破圈。</p></div></div>
+      <div class="star-row"><span class="k">T</span><div class="t"><b>TASK · 核心任务</b><p>结合产品卖点打造兼具视觉冲击力与互动率的标杆内容。</p></div></div>
+      <div class="star-row"><span class="k">A</span><div class="t"><b>ACTION · 操盘动作</b><p>采用第一视角 Vlog 与航拍结合；在 F1 上海站期间捕捉受众情绪，策划“多语种志愿者”独特视角。</p></div></div>
+      <div class="star-row"><span class="k">R</span><div class="t"><b>RESULT · 数据结果</b><p>产出单条 <span class="hl-r">1000w+ 播放</span>、<span class="hl-b">100w+ 点赞</span>的现象级爆款。</p></div></div>
+    </div>
+  </article>
+
+  <!-- 04 科大讯飞：上图下文 -->
+  <article class="exp-ifly reveal">
+    <div class="exp-head"><span class="num">04</span><span class="co">科大讯飞 iFLYTEK<span>BRAND ASSISTANT INTERN · ASTUDIO 智能体</span></span></div>
+    <div class="wide"><div class="media-ph has-media ar-poster" data-title="校园AI微应用挑战赛" data-project="iflytek" data-ratio="2478:1455 · 通栏宽图" data-note="讯飞 AStudio「赛博制作人计划·校园AI微应用挑战赛」活动页截图。" data-code="&lt;img src='assets/iflytek.png' style='width:100%;object-fit:cover' alt='讯飞AStudio校园AI微应用挑战赛'&gt;"><img src="assets/iflytek.png" class="fill-img" alt="讯飞 AStudio 校园AI微应用挑战赛"></div></div>
+    <div class="body">
+      <div class="name">
+        <h3>科大讯飞<br>iFLYTEK</h3>
+        <div class="convert">33.3%<small>高报名转化率</small></div>
+      </div>
+      <div class="stars">
+        <div class="star-row"><span class="k">S</span><div class="t"><b>SITUATION · 商业情境</b><p>推广讯飞 Astudio 智能体，需在大学生群体中普及产品并引导体验。</p></div></div>
+        <div class="star-row"><span class="k">T</span><div class="t"><b>TASK · 核心任务</b><p>拉新促活，推进 AI 赛事报名，收集真实用户反馈。</p></div></div>
+        <div class="star-row"><span class="k">A</span><div class="t"><b>ACTION · 操盘动作</b><p>多维社媒宣发与校园社群承接；基于 UGC 测试与数据复盘迭代选题；搭建 Agent 使用工具降低体验门槛。</p></div></div>
+        <div class="star-row"><span class="k">R</span><div class="t"><b>RESULT · 数据结果</b><p>实现 <span class="hl-r">33.3%</span> 高报名转化率，累计引导 <span class="hl-b">300+ 人</span>参与，沉淀 <span class="hl-b">20 个</span>高质量 Agent 作品。</p></div></div>
+      </div>
+    </div>
+  </article>
+
+  <!-- 05 江苏广电：左右各 50% -->
+  <article class="exp-jsbc reveal">
+    <div class="media"><div class="media-ph ar-45 has-media" data-title="《一站到底·少年季》节目视频" data-project="jsbc" data-ratio="4:5 · 竖屏" data-note="江苏卫视《一站到底·少年季》节目片段 / 现场工作竖屏视频。" data-code="&lt;video src='assets/yizhandaodi.mp4' controls style='width:100%;aspect-ratio:4/5;object-fit:cover'&gt;&lt;/video&gt;"><video src="assets/yizhandaodi.mp4" class="fill-img" autoplay muted loop playsinline></video></div></div>
+    <div class="txt">
+      <div>
+        <div class="exp-head" style="padding-left:0;padding-right:0;border-top:none;"><span class="num">05</span><span class="co">江苏广电 JSBC<span>DIRECTOR ASSISTANT INTERN · 一站到底·少年季</span></span></div>
+        <div class="expo">16 亿+<small>整季全网曝光 · 多城收视率破 1%</small></div>
+      </div>
+      <div>
+        <div class="star-row"><span class="k">S</span><div class="t"><b>SITUATION · 商业情境</b><p>参与《一站到底·少年季》录制，需在紧凑行程下保障台本、艺人统筹与商务植入落地。</p></div></div>
+        <div class="star-row"><span class="k">T</span><div class="t"><b>TASK · 核心任务</b><p>协助撰写第 <span class="hl-b">3、8 期</span>台本，保障现场录制顺畅，优化赞助商信息曝光。</p></div></div>
+        <div class="star-row"><span class="k">A</span><div class="t"><b>ACTION · 操盘动作</b><p>提前制定应急预案与行程对齐；将赞助商信息巧妙融入互动环节与人物表达。</p></div></div>
+        <div class="star-row"><span class="k">R</span><div class="t"><b>RESULT · 数据结果</b><p>保障节目零事故录制；整季全网曝光 <span class="hl-r">16 亿+</span>，实现商务信息与娱乐性高平衡。</p></div></div>
+      </div>
+    </div>
+  </article>
+</section>
+
+<!-- ============ 模块 4 · AI PROJECTS · BENTO ============ -->
+<section id="projects">
+  <div class="sec-head reveal"><h2>AI Projects</h2><span class="idx">04 / 05 — AI 落地实践</span></div>
+  <div class="bento">
+    <div class="bento-box b-a reveal">
+      <div class="bento-tag">PROJECT A · 独立搭建</div>
+      <h3>英语即兴演讲网站</h3>
+      <div class="bento-tools"><span>Prompt Engineering</span><span>前端基础</span><span>LLM</span></div>
+      <p>利用大模型能力，搭建辅助英语即兴演讲与逻辑训练的 Web 应用，将 AI 转化为可交互的学习工具。</p>
+      <div class="media-ph has-media" data-title="EasySpeaking 1Min 网站" data-project="easyspeaking" data-ratio="网站首页截图" data-note="EasySpeaking 1Min 英语即兴演讲网站首页截图；点击图片可跳转线上站点。" data-code="&lt;a href='https://tingyuzhang043-tech.github.io/easyspeaking1min/' target='_blank' rel='noopener' onclick='event.stopPropagation()'&gt;&lt;img src='assets/easyspeaking-site.png' style='width:100%;display:block' alt='EasySpeaking 1Min 网站截图'&gt;&lt;/a&gt;"><a href="https://tingyuzhang043-tech.github.io/easyspeaking1min/" target="_blank" rel="noopener" onclick="event.stopPropagation()" style="display:block;line-height:0;"><img src="assets/easyspeaking-site.png" style="width:100%;display:block;" alt="EasySpeaking 1Min 网站截图"></a></div>
+    </div>
+    <div class="b-side">
+      <div class="bento-box b-b reveal">
+        <div class="bento-tag">PROJECT B · 产品设计 + 搭建</div>
+        <h3>简历修改网站</h3>
+        <div class="bento-tools"><span>AI 工作流</span><span>Agent 搭建</span></div>
+        <p>结合 HR 视角与 AI 算法，提供简历打分、诊断与优化建议。</p>
+        <div class="media-ph has-media" data-title="简历定制工坊" data-project="resume" data-ratio="网站首页截图" data-note="AI 简历定制工坊界面截图；点击图片可跳转线上站点。" data-code="&lt;a href='http://astudio-site-prod.xfyun.cn/artifact/proj_01a0a508d8f240a99d75/index.html' target='_blank' rel='noopener' onclick='event.stopPropagation()'&gt;&lt;img src='assets/resume-tailor-site.png' style='width:100%;display:block' alt='简历修改网站截图'&gt;&lt;/a&gt;"><a href="http://astudio-site-prod.xfyun.cn/artifact/proj_01a0a508d8f240a99d75/index.html" target="_blank" rel="noopener" onclick="event.stopPropagation()" style="display:block;line-height:0;"><img src="assets/resume-tailor-site.png" style="width:100%;display:block;" alt="简历修改网站截图"></a></div>
+      </div>
+      <div class="bento-box b-c reveal">
+        <div class="bento-tag">PROJECT B+ · 双语内容</div>
+        <h3>中俄论语网站</h3>
+        <div class="bento-tools"><span>LLM</span><span>双语语料</span><span>前端</span></div>
+        <p>结合俄语专业背景，探索面向中俄双语场景的语言学习与内容网站。</p>
+        <div class="media-ph has-media" data-title="中俄论语网站" data-project="lunyu" data-ratio="网站首页截图" data-note="子曰 · 论语中俄对照网站首页截图；点击图片可跳转线上站点。" data-code="&lt;a href='https://tingyuzhang043-tech.github.io/ziyue-lunyu/' target='_blank' rel='noopener' onclick='event.stopPropagation()'&gt;&lt;img src='assets/cn-ru-lunyu-site.png' style='width:100%;display:block' alt='中俄论语网站截图'&gt;&lt;/a&gt;"><a href="https://tingyuzhang043-tech.github.io/ziyue-lunyu/" target="_blank" rel="noopener" onclick="event.stopPropagation()" style="display:block;line-height:0;"><img src="assets/cn-ru-lunyu-site.png" style="width:100%;display:block;" alt="中俄论语网站截图"></a></div>
+      </div>
+    </div>
+    <div class="bento-box b-d reveal">
+      <div class="bento-tag">PROJECT C · 宝洁项目衍生 · 创意 + AIGC 操盘</div>
+      <div class="inner">
+        <div>
+          <h3>AI 剃须刀<br>效果广告</h3>
+          <div class="bento-tools"><span>即梦</span><span>可灵</span><span>AIGC 工作流</span></div>
+          <p>运用 AIGC 技术生成吉列产品视觉素材，替代传统实拍，显著提升广告产出效率。</p>
+          <div class="b-spec">9:16 竖屏 · 16 SEC · 单人全流程 AI 产出</div>
+        </div>
+        <div class="media-ph has-media" data-title="AI 剃须刀效果广告" data-project="aigc" data-ratio="9:16 · 竖屏视频" data-note="AIGC 生成的吉列剃须刀效果广告成片（竖屏）。" data-code="&lt;video src='assets/gillete-aigc-web.mp4' controls playsinline style='width:100%;aspect-ratio:9/16;object-fit:cover'&gt;&lt;/video&gt;"><video src="assets/gillete-aigc-web.mp4" class="fill-img" autoplay muted loop playsinline></video></div>
+        <div class="b-flow">
+          <div class="b-flow-t">WORKFLOW / 制作链路</div>
+          <ol>
+            <li><span>01</span><div>概念与卖点拆解<em>把剃须刀的核心卖点转成镜头语言</em></div></li>
+            <li><span>02</span><div>提示词与素材生成<em>即梦 / 可灵 批量产出产品画面</em></div></li>
+            <li><span>03</span><div>多轮筛选与迭代<em>挑出可用镜头，补齐光影与细节</em></div></li>
+            <li><span>04</span><div>剪辑与包装<em>卡点节奏 + 字幕，输出竖屏成片</em></div></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 模块 5 · SKILLS + FOOTER ============ -->
+<section id="skills">
+  <div class="sec-head reveal"><h2>Skills &amp; Interests</h2><span class="idx">05 / 05 — 技能 · 语言 · 兴趣</span></div>
+  <div class="skill-grid">
+    <div class="col reveal">
+      <h3>Toolkit · 技能</h3>
+      <div class="tag-cloud"><span>Pr</span><span>Ae</span><span>Ps</span><span>Ai</span><span>剪映</span><span>MySQL</span><span>CodeX</span><span>Office 365</span></div>
+    </div>
+    <div class="col reveal">
+      <h3>Languages · 语言</h3>
+      <div class="lang-line"><span>英语 / ENGLISH</span><span class="v">CET-6 649 · 流利商务沟通</span></div>
+      <div class="lang-line"><span>俄语 / RUSSIAN</span><span class="v">专业四级</span></div>
+      <div class="lang-line"><span>普通话 / MANDARIN</span><span class="v">一级乙等</span></div>
+      <h3 style="margin-top:32px;">Interests · 兴趣</h3>
+      <div class="interest-txt">摄影摄像 — 用镜头记录真实场景与人物，保持对视觉与叙事的持续敏感。<br><span class="id">全网 ID · 张小庭不停 / IG · miles.zty</span></div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-label reveal">CONTACT — LET'S TALK</div>
+  <a class="footer-mail reveal" href="mailto:mileszhang2005@163.com">mileszhang2005@163.com</a>
+  <div class="footer-row reveal">
+    <div class="avail">[ 1月6日到岗 ] &nbsp; · &nbsp; 可持续 6 个月</div>
+    <a href="#top" style="font-family:var(--f-mono);font-size:12px;font-weight:700;border-bottom:1px solid #666;padding-bottom:3px;">BACK TO TOP ↑</a>
+  </div>
+  <div class="footer-bottom"><span>© 2026 张庭宇 ZHANG TINGYU</span><span>MARKETING · BRAND · CONTENT</span><span>EDITORIAL LAYOUT / GRID + TYPE</span></div>
+</footer>
+
+<!-- ============ MODAL ============ -->
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="mTitle" tabindex="-1">
+    <button class="modal-x" data-close aria-label="关闭">×</button>
+    <div class="modal-kicker" id="mKicker">PROJECT DETAIL / 项目详情</div>
+    <h3 id="mTitle">项目名称</h3>
+    <p class="modal-lead" id="mLead"></p>
+    <div class="modal-meta" id="mFacts"></div>
+    <div class="modal-tags" id="mTags"></div>
+    <div id="mBody"></div>
+    <div id="mLink"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 滚动淡入 */
+  var items=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+    },{threshold:.1,rootMargin:'0px 0px -6% 0px'});
+    items.forEach(function(el,i){ el.style.transitionDelay=(Math.min(i%4,3)*55)+'ms'; io.observe(el); });
+  }else{ items.forEach(function(el){ el.classList.add('in'); }); }
+
+  /* 项目详情弹窗 */
+  var PROJECTS={
+    pg:{
+      tag:'EXPERIENCE 01 / P&G 宝洁 · 品牌营销',
+      title:'吉列 × F1 Audi 联名营销',
+      lead:'把「吉列助力你的高光时刻」从一句主张，落成一套能跑量的内容资产：系列脚本、直播间方案、AI 效果广告与投放素材。',
+      facts:[['ROLE · 角色','品牌营销项目实习生'],['PROJECT · 项目','吉列 × F1 Audi 联名'],['RESULT · 结果','ROI 3.87 · CTR 4.96%'],['HONOR · 评价','终审获评 Best Case']],
+      tags:['用户洞察','短视频创意','直播方案','投放素材','效果复盘'],
+      blocks:[
+        ['SITUATION · 商业情境','吉列与 F1 Audi 开展联名营销，需要把联合品牌的主张，转化为能精准触达核心受众的营销内容。'],
+        ['TASK · 核心任务','深挖剃须人群的真实使用动因，把用户洞察转化为具体的传播方案与短视频创意。'],
+        ['ACTION · 操盘动作','提炼「吉列助力你的高光时刻」主张；设计 3 个系列脚本，协同产出抖音直播间方案、AI 效果广告创意，并落地 10 条投放素材。'],
+        ['RESULT · 数据结果','ROI 3.87、CTR 4.96%，跑赢同期大盘 1.28%；项目终审获评 Best Case。']
+      ]
+    },
+    creator:{
+      tag:'EXPERIENCE 02 / CREATOR · 个人 IP',
+      title:'全平台内容创作者 · 从 0 到 1',
+      lead:'在抖音、小红书做原生内容，把「内容创作—品牌种草—商业变现」跑成一条完整链路。',
+      facts:[['PLATFORM · 平台','小红书 / 抖音'],['FOLLOWERS · 粉丝','全网 10w+'],['TOP VIEW · 单条最高','1460w 播放'],['BRANDS · 合作品牌','28+']],
+      tags:['内容策划','达人营销','商务谈判','数据复盘'],
+      blocks:[
+        ['SITUATION · 商业情境','从 0 到 1 探索多平台生态，建立具备高度粘性的个人 IP。'],
+        ['TASK · 核心任务','在保持原生内容质感的前提下，跑通「内容创作—品牌种草—商业变现」链路。'],
+        ['ACTION · 操盘动作','洞察粉丝画像与数据漏斗；把品牌 Brief 转化为符合平台语境的爆款内容；独立完成商务谈判、脚本创意与效果复盘。'],
+        ['RESULT · 数据结果','全网沉淀 10w+ 粉丝，单条播放 1460w；累计拓展并合作 28+ 品牌。']
+      ]
+    },
+    insta:{
+      tag:'EXPERIENCE 03 / 影石 Insta360',
+      title:'影石校园创作者大使',
+      lead:'用第一视角 Vlog 与航拍，把产品卖点拍成能在校园与赛事现场破圈的短视频。',
+      facts:[['ROLE · 角色','校内创作者大使'],['TOP VIEW · 单条播放','1000w+'],['LIKES · 点赞','100w+'],['SCENE · 场景','校园 / F1 上海站']],
+      tags:['Vlog 拍摄','航拍','看点策划','剪辑'],
+      blocks:[
+        ['SITUATION · 商业情境','作为大使需高频产出高质量短视频，实现影石产品在校园场景的破圈。'],
+        ['TASK · 核心任务','结合产品卖点打造兼具视觉冲击力与互动率的标杆内容。'],
+        ['ACTION · 操盘动作','采用第一视角 Vlog 与航拍结合；在 F1 上海站期间捕捉受众情绪，策划「多语种志愿者」的独特视角。'],
+        ['RESULT · 数据结果','产出单条 1000w+ 播放、100w+ 点赞的现象级爆款。']
+      ]
+    },
+    iflytek:{
+      tag:'EXPERIENCE 04 / 科大讯飞 iFLYTEK',
+      title:'AStudio 校园 AI 微应用挑战赛',
+      lead:'面向大学生推广 AStudio 智能体，用一场赛事把「看广告」变成「动手做一个 Agent」。',
+      facts:[['ROLE · 角色','品牌助理实习生'],['CONVERT · 报名转化','33.3%'],['REACH · 参与人数','300+ 人'],['OUTPUT · 沉淀作品','20 个 Agent']],
+      tags:['社媒宣发','校园社群','UGC 测试','Agent 搭建'],
+      blocks:[
+        ['SITUATION · 商业情境','推广讯飞 AStudio 智能体，需要在大学生群体中普及产品并引导真实体验。'],
+        ['TASK · 核心任务','拉新促活，推进 AI 赛事报名，并收集可用的用户反馈。'],
+        ['ACTION · 操盘动作','多维社媒宣发与校园社群承接；基于 UGC 测试与数据复盘迭代选题；搭建 Agent 使用工具，降低体验门槛。'],
+        ['RESULT · 数据结果','实现 33.3% 高报名转化率，累计引导 300+ 人参与，沉淀 20 个高质量 Agent 作品。']
+      ]
+    },
+    jsbc:{
+      tag:'EXPERIENCE 05 / 江苏广电 JSBC',
+      title:'《一站到底·少年季》导演组',
+      lead:'在紧凑的录制行程里，同时保障台本、艺人统筹与商务植入落地。',
+      facts:[['ROLE · 角色','导演助理实习生'],['SCRIPT · 台本','第 3、8 期'],['EXPOSURE · 全网曝光','16 亿+'],['RATING · 收视','多城破 1%']],
+      tags:['台本撰写','艺人统筹','商务植入','现场执行'],
+      blocks:[
+        ['SITUATION · 商业情境','参与《一站到底·少年季》录制，需在紧凑行程下保障台本、艺人统筹与商务植入落地。'],
+        ['TASK · 核心任务','协助撰写第 3、8 期台本，保障现场录制顺畅，并优化赞助商信息曝光。'],
+        ['ACTION · 操盘动作','提前制定应急预案与行程对齐；把赞助商信息巧妙融入互动环节与人物表达。'],
+        ['RESULT · 数据结果','保障节目零事故录制；整季全网曝光 16 亿+，实现商务信息与娱乐性的高平衡。']
+      ]
+    },
+    easyspeaking:{
+      tag:'PROJECT A / AI PROJECTS · 独立搭建',
+      title:'EasySpeaking 1Min 英语即兴演讲网站',
+      lead:'一个打开就能练的即兴演讲训练台：随机出题、1 分钟计时、结构化框架即时提示。',
+      facts:[['TYPE · 类型','Web 应用 · 独立搭建'],['STACK · 技术','Prompt Engineering · LLM'],['ROLE · 角色','产品设计 + 前端搭建'],['OPEN · 状态','已上线可访问']],
+      tags:['LLM','Prompt Engineering','前端基础'],
+      blocks:[
+        ['WHY · 起点','即兴演讲最缺的是「随时能练的题目 + 即时反馈」，而市面工具多为课程制，很难碎片化练习。'],
+        ['HOW · 做法','用大模型生成即兴题目与结构化表达框架（观点—理由—例子—收束），配合 1 分钟倒计时训练；前端做成极简交互，打开即练、无需注册。'],
+        ['RESULT · 结果','把一个抽象的软技能，变成可交互、可重复训练的 Web 工具，形成完整的口语练习闭环。']
+      ],
+      link:'https://tingyuzhang043-tech.github.io/easyspeaking1min/'
+    },
+    resume:{
+      tag:'PROJECT B / AI PROJECTS · 产品设计 + 搭建',
+      title:'简历定制工坊 Resume Tailor',
+      lead:'不做盲目润色，而是按目标岗位的 JD 给简历打分、诊断缺口，再按岗位重剪裁。',
+      facts:[['TYPE · 类型','AI 工具站'],['PLATFORM · 平台','讯飞 AStudio'],['CAPABILITY · 能力','Agent 工作流'],['OPEN · 状态','已上线可访问']],
+      tags:['AI 工作流','Agent 搭建','产品设计'],
+      blocks:[
+        ['WHY · 起点','求职者改简历多是「凭感觉润色」，真正缺的是针对具体岗位 JD 的对齐与量化诊断。'],
+        ['HOW · 做法','以 HR 视角拆解 JD 关键词，让 AI 对简历做匹配度打分、指出能力缺口，并给出可执行的修改建议；用 Agent 工作流把上传—解析—诊断—重写串成一条链路。'],
+        ['RESULT · 结果','一版简历可以按不同岗位快速重剪裁，显著缩短投递前的准备时间。']
+      ],
+      link:'http://astudio-site-prod.xfyun.cn/artifact/proj_01a0a508d8f240a99d75/index.html'
+    },
+    lunyu:{
+      tag:'PROJECT B+ / AI PROJECTS · 双语内容',
+      title:'子曰 · 论语中俄对照网站',
+      lead:'把俄语专业背景变成可展示的双语内容资产：论语原文与俄译本逐句对照阅读。',
+      facts:[['TYPE · 类型','双语内容站'],['CORPUS · 语料','论语原文 + 俄译本'],['STACK · 技术','LLM 校对 · 前端'],['OPEN · 状态','已上线可访问']],
+      tags:['双语语料','LLM','内容排版'],
+      blocks:[
+        ['WHY · 起点','想把俄语专业能力转化为看得见的内容作品，同时验证「古典文本 + 双语对照」的阅读体验。'],
+        ['HOW · 做法','整理论语原文与俄语译本做逐句对照，用 LLM 辅助校对与注释生成；前端以极简排版还原经典文本的阅读节奏。'],
+        ['RESULT · 结果','一个可公开展示、可直接分享的中俄双语文化站点。']
+      ],
+      link:'https://tingyuzhang043-tech.github.io/ziyue-lunyu/'
+    },
+    aigc:{
+      tag:'PROJECT C / AI PROJECTS · 创意 + AIGC 操盘',
+      title:'AI 剃须刀效果广告',
+      lead:'用 AIGC 替代部分实拍，单人走完从概念到 16 秒竖屏成片的全流程。',
+      facts:[['FORMAT · 形态','9:16 竖屏 · 16s'],['TOOLS · 工具','即梦 · 可灵'],['MODE · 模式','单人全流程 AI 产出'],['SOURCE · 来源','宝洁项目衍生']],
+      tags:['即梦','可灵','AIGC 工作流','剪辑包装'],
+      blocks:[
+        ['WHY · 起点','效果广告素材需求高频，实拍的成本与周期是明显瓶颈，想验证 AIGC 是否能替代部分实拍环节。'],
+        ['HOW · 做法','把产品卖点拆成镜头语言，用提示词批量生成产品画面；多轮筛选后补齐光影与细节，再用卡点剪辑与字幕包装成竖屏成片。'],
+        ['RESULT · 结果','单人完成「概念—生成—筛选—成片」的完整链路，素材产出效率相比实拍显著提升。']
+      ]
+    }
+  };
+  var modal=document.getElementById('modal');
+  var mKicker=document.getElementById('mKicker');
+  var mTitle=document.getElementById('mTitle');
+  var mLead=document.getElementById('mLead');
+  var mFacts=document.getElementById('mFacts');
+  var mTags=document.getElementById('mTags');
+  var mBody=document.getElementById('mBody');
+  var mLink=document.getElementById('mLink');
+  function open(el){
+    var d=PROJECTS[el.getAttribute('data-project')];
+    if(!d){
+      d={tag:'DETAIL / 项目详情',title:el.getAttribute('data-title')||'素材',lead:el.getAttribute('data-note')||'',facts:[],tags:[],blocks:[]};
+    }
+    mKicker.textContent=d.tag;
+    mTitle.textContent=d.title;
+    mLead.textContent=d.lead||'';
+    mFacts.innerHTML=(d.facts||[]).map(function(f){
+      return '<div><span class="lbl">'+f[0]+'</span><span class="val">'+f[1]+'</span></div>';
+    }).join('');
+    mFacts.style.display=(d.facts&&d.facts.length)?'grid':'none';
+    mTags.innerHTML=(d.tags||[]).map(function(t){ return '<span>'+t+'</span>'; }).join('');
+    mTags.style.display=(d.tags&&d.tags.length)?'flex':'none';
+    mBody.innerHTML=(d.blocks||[]).map(function(b){
+      return '<div class="modal-block"><b>'+b[0]+'</b><p>'+b[1]+'</p></div>';
+    }).join('');
+    mLink.innerHTML=d.link?('<a class="modal-link" href="'+d.link+'" target="_blank" rel="noopener">访问项目站点 →</a>'):'';
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden','false');
+    document.body.classList.add('modal-lock');
+    modal.querySelector('.modal-box').focus();
+  }
+  function close(){
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden','true');
+    document.body.classList.remove('modal-lock');
+  }
+  document.querySelectorAll('.media-ph').forEach(function(el){
+    el.setAttribute('tabindex','0');
+    el.setAttribute('role','button');
+    el.addEventListener('click',function(){ open(el); });
+    el.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); open(el); } });
+  });
+  modal.querySelectorAll('[data-close]').forEach(function(el){ el.addEventListener('click',close); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') close(); });
+})();
+</script>
+</body>
+</html>

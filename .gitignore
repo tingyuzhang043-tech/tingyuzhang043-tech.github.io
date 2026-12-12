@@ -1,0 +1,11 @@
+# 本地工作区数据（记忆、会话、调试产物）
+.workbuddy/
+_cut/
+_*.py
+_*.html
+_*.png
+
+# 系统文件
+Thumbs.db
+.DS_Store
+desktop.ini
