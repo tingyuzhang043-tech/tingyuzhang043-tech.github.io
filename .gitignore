@@ -4,6 +4,10 @@ _cut/
 _*.py
 _*.html
 _*.png
+_*.js
+
+# 导出的作品集 PDF（投递用产物，不进站点仓库）
+*.pdf
 
 # 系统文件
 Thumbs.db
